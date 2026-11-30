@@ -1,9 +1,58 @@
 function setup() {
-  createCanvas(400, 400);
-  // Help blind or low-vision users understand your sketch
-  describe("A 400 by 400 pixel gray canvas.");
+  createCanvas(800 * canvassize, 800 * canvassize);
 }
-
+let canvassize = 0.786
 function draw() {
-  background(220);
+  scale(canvassize)
+  background('#fef4f7');
+  stroke(5)
+  fill(97, 50, 9)
+  rect(170, 335, 45, 45)
+  fill('darkgreen')
+  triangle(67, 335, 190, 300, 324, 335)
+  fill('green')
+  triangle(85, 305, 190, 275, 304, 305)
+  fill('teal')
+  triangle(105, 280, 190, 245, 284, 280)
+  fill('lime')
+  triangle(125, 250, 190, 215, 264, 250)
+  fill('chartreuse')
+  triangle(145, 220, 190, 185, 244, 220)
+  fill('lightgreen')
+  triangle(165, 190, 190, 155, 224, 190)
+  fill('hsla(151,75%,75%,0.97)')
+  triangle(178, 160, 190, 140, 204, 160)
+  fill(mouseX, mouseY, 0)
+  ellipse(179, 189, 10, 10)
+  ellipse(220, 294, 10, 10)
+  ellipse(97, 330, 10, 10)
+  fill(128, mouseX, mouseY)
+  ellipse(148, 248, 10, 10)
+  ellipse(198, 160, 10, 10)
+  fill(mouseX, 0, mouseY)
+  ellipse(215, 334, 10, 10)
+  ellipse(228, 217, 10, 10)
+  ellipse(125, 275, 10, 10)
+  fill(mouseY, 165, mouseX)
+  ellipse(187, 219, 10, 10)
+  ellipse(271, 300, 10, 10)
+  ellipse(157, 302, 10, 10)
+  fill(mouseX, 255, mouseY)
+  ellipse(180, 261, 10, 10)
+  ellipse(204, 179, 10, 10)
+  ellipse(300, 333, 10, 10)
+  fill(255, mouseY, mouseX)
+  ellipse(170, 323, 10, 10)
+  ellipse(238, 244, 10, 10)
+  
+  //star
+  stroke(0, 0)
+  fill(255, mouseX, mouseY)
+  triangle(176, 145, 188, 145, 186, 138)
+  triangle(188, 145, 194, 145, 191, 159)
+  triangle(194, 145, 198, 138, 207, 142)
+  triangle(198, 138, 190, 131, 200, 124)
+  triangle(190, 131, 188, 145, 179, 123)
+  quad(190, 130, 198, 137, 194, 146, 187, 145)
+  print(mouseX, mouseY)
 }
